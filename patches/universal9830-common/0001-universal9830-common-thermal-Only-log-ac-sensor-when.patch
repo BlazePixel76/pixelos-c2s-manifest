@@ -1,0 +1,26 @@
+From 1b94d02368ada3af6b9dccc6aa1c49c73084fa43 Mon Sep 17 00:00:00 2001
+From: BlazePixel76 <257001823+BlazePixel76@users.noreply.github.com>
+Date: Sun, 29 Nov 2026 17:54:08 +0300
+Subject: [PATCH] universal9830-common: thermal: Only log ac sensor when
+ throttling
+
+The ac sensor is monitored, so it gets polled every 2 seconds. Without a LogLevel it defaults to NONE and logs every reading at INFO, spamming logcat.
+---
+ configs/thermal/thermal_info_config.json | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/configs/thermal/thermal_info_config.json b/configs/thermal/thermal_info_config.json
+index 1c6c300..8692456 100644
+--- a/configs/thermal/thermal_info_config.json
++++ b/configs/thermal/thermal_info_config.json
+@@ -113,6 +113,7 @@
+             ],
+             "VrThreshold": "NAN",
+             "Multiplier": 0.001,
++            "LogLevel": 1,
+             "Monitor": true
+         },
+         {
+-- 
+2.56.1
+
