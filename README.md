@@ -4,7 +4,7 @@ Unofficial PixelOS (Android 17) for the Galaxy Note 20 Ultra Exynos, 4G and 5G (
 
 ## Downloads
 
-Latest build: [Releases](https://github.com/BlazePixel76/pixelos-c2s-manifest/releases/latest) (ROM zip is on [Gofile](https://gofile.io/d/RFSln38u), recovery is attached to the release)
+Latest build: [Releases](https://github.com/BlazePixel76/pixelos-c2s-manifest/releases/latest) (ROM zip is on [Gofile](https://gofile.io/d/mWxuMBpq), recovery is attached to the release)
 
 Optional root kernel: [BakaKrnl](https://github.com/BlazePixel76/BakaKrnl-c2s)
 
